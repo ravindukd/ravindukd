@@ -5,16 +5,16 @@
 
 ## Experience
 
-- **Frontend:** React, Svelte 🌐
-- **Backend:** Node.js, Express, Laravel, Supabase 🔧
-- **Mobile:** Flutter, Kotlin 📱
+- **Frontend:** React, Angular, Svelte 🌐
+- **Backend:** Node.js, Express, NestJs, SpringBoot, Django, Laravel, Supabase 🔧
+- **Mobile:** Flutter, Kotlin, Swift 📱
 - **Database:** MongoDB, MySQL, Postgres, Firebase, Weaviate 💾
 - **DevOps:** Docker, AWS, Azure, Github Actions ☁️
-- **Languages:** JavaScript, Java, Dart, Python, PHP, Kotlin 💻
+- **Languages:** JavaScript, Java, Dart, Python, PHP, Kotlin, Swift 💻
 
 ## Bonus Skill
 
-- Can read docs and write code—because, why not? 😏
+- Can read docs and write **synthetic code**--because, why not? 😏
 
 ## Contact
 
