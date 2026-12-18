@@ -1,22 +1,13 @@
-# Ravindu K. Dilshan
+# Hi, I'm Ravindu 👋
 
-![GitHub followers](https://img.shields.io/github/followers/ravindukd?style=social)
-![GitHub stars](https://img.shields.io/github/stars/ravindukd?style=social)
+Software developer at [Axoten](https://github.com/axoten), based in Sri Lanka. I build web, mobile and backend products, from Laravel and Node APIs to Flutter and Android apps.
 
-## Experience
+## What I work with
 
-- **Frontend:** React, Angular, Svelte 🌐
-- **Backend:** Node.js, Express, NestJs, SpringBoot, Django, Laravel, Supabase 🔧
-- **Mobile:** Flutter, Kotlin, Swift 📱
-- **Database:** MongoDB, MySQL, Postgres, Firebase, Weaviate 💾
-- **DevOps:** Docker, AWS, Azure, Github Actions ☁️
-- **Languages:** JavaScript, Java, Dart, Python, PHP, Kotlin, Swift 💻
+**Web & backend:** TypeScript, React, NestJS, Laravel, Node.js  
+**Mobile:** Flutter, Kotlin  
+**Infra:** Docker, GitHub Actions, AWS
 
-## Bonus Skill
+## Find me
 
-- Can read docs and write **synthetic code**--because, why not? 😏
-
-## Contact
-
-🌐 **Website:** [ravindukd.github.io](https://ravindukd.github.io) &nbsp;&nbsp; **|** &nbsp;&nbsp; 📧 **Email:** [ravindukd@gmail.com](mailto:ravindukd@gmail.com)  
-💼 **LinkedIn:** [linkedin.com/in/ravindukd](https://linkedin.com/in/ravindukd) &nbsp;&nbsp; **|** &nbsp;&nbsp; ✍️ **Medium:** [medium.com/ravindu-kavishka](https://medium.com/ravindu-kavishka)
+[Website](https://ravindukd.github.io) · [LinkedIn](https://linkedin.com/in/ravindukd) · [Medium](https://medium.com/ravindu-kavishka) · [Email](mailto:ravindukd@gmail.com)
