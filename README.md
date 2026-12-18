@@ -1,12 +1,15 @@
 # Hi, I'm Ravindu 👋
 
-Software developer at [Axoten](https://github.com/axoten), based in Sri Lanka. I build web, mobile and backend products, from Laravel and Node APIs to Flutter and Android apps.
+**Building apps for people, and tools for the agents working beside them.**
 
-## What I work with
+I'm a developer at [Axoten](https://github.com/axoten) in Sri Lanka. Day to day that means mobile apps and the backends behind them. On the side, I build open-source MCP servers that let AI agents drive real creative software.
 
-**Web & backend:** TypeScript, React, NestJS, Laravel, Node.js  
-**Mobile:** Flutter, Kotlin  
-**Infra:** Docker, GitHub Actions, AWS
+## Open source
+
+- **[blender-mcp](https://github.com/ravindukd/blender-mcp)**: an MCP server that runs inside Blender. Agents can model, render, bake and export game-ready assets.
+- **[gamedev-mcp](https://github.com/ravindukd/gamedev-mcp)**: the same idea for Unity 6 and Krita.
+- **[live-quiz](https://github.com/ravindukd/live-quiz)**: real-time quizzes for classrooms and events.
+- **[ziro-lang](https://github.com/ravindukd/ziro-lang)**: a small interpreter I wrote to learn how languages work.
 
 ## Find me
 
